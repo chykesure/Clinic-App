@@ -1,0 +1,17 @@
+# Ignore installers
+*.exe
+
+# Ignore Database folder
+Database/
+
+# Node
+node_modules/
+
+# Vendor
+vendor/
+
+# Env
+.env
+
+# Logs
+*.log
